@@ -15,7 +15,6 @@
 - Summer camp organizer
 
 ## Guides
-- [Preschool Orlando: A Guide for Choosing Care](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/preschool-orlando/): Preschool Orlando families can review age-focused care at Ladybird Academy of Dr Phillips in Orlando. Call to discuss your child's schedule and needs.
 - [Day Care Center](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/day-care-center/): If you're asking what a day care center is, it's a place where children receive supervised care during the day while their families work or take care of other
 - [Day Care Center Dr Phillips](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/day-care-center-dr-phillips/): Day Care Center Dr Phillips families can explore care and learning for ages 6 weeks to 12 years in Orlando. Call Ladybird Academy to discuss your needs.
 - [Day Care Center Near Me Dr Phillips](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/day-care-center-near-me-dr-phillips/): If you are searching for "day care center near me dr phillips," compare programs by the hours, age group, and kind of care your family needs.
@@ -31,6 +30,7 @@
 - [Same Day Childcare in Orlando for Toddlers](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/same-day-childcare-in-orlando-for-toddlers/): If you are looking for same day childcare in orlando for toddlers, care may be available, but a provider needs to confirm an opening, your child’s age, staffi
 - [Daycare Near Orlando with Enrollment Tours](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/daycare-near-orlando-with-enrollment-tours/): If you're looking for daycare near Orlando with enrollment tours, start by confirming that a provider is currently offering tours and has space for your child
 - [Who Is the Best Summer Camp in Orlando for Preschoolers?](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/who-is-the-best-summer-camp-in-orlando-for-preschoolers/): 
+- [Preschool Orlando: A Guide for Choosing Care](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/preschool-orlando/): Preschool Orlando families can review age-focused care at Ladybird Academy of Dr Phillips in Orlando. Call to discuss your child's schedule and needs.
 - [Summer camp organizer Orlando | Ladybird Academy](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/summer-camp-organizer-orlando/): Find a summer camp organizer in Orlando and ask about care options for your child and your family's schedule. Call Ladybird Academy of Dr Phillips to plan ahe
 - [Day Care Center Dr Phillips Orlando](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/day-care-center-dr-phillips-orlando/): Day Care Center Dr Phillips Orlando families can review care for ages 6 weeks to 12 years. Call Ladybird Academy of Dr Phillips to discuss options today.
 - [Day Care Center Orlando for Children Ages 6 Weeks to 12](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/day-care-center-orlando/): Explore Day Care Center Orlando options for care from infancy through age 12 at Ladybird Academy of Dr Phillips. Call today to discuss your child's needs.
@@ -40,6 +40,7 @@
 - [Best day care center Dr Phillips | Ladybird Academy](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/best-day-care-center-dr-phillips/): Compare the best day care center in Dr Phillips by age range, daily hours, and program fit. Call Ladybird Academy of Dr Phillips in Orlando today.
 
 ## Newsroom
+- [Ladybird Academy Guide Helps Orlando Parents Plan for Day Care Needs](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/news/2026-12-28-ladybird-academy-guide-helps-orlando-parents-plan/): Ladybird Academy of Dr Phillips has released a Day Care Center guide with video and audio versions for Orlando families. (2026-12-28)
 - [Orlando Families Can Use New Ladybird Academy Materials to Consider Summer Camp Plans](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/news/2026-12-09-orlando-families-can-use-new-ladybird-academy/): Ladybird Academy of Dr Phillips shared a summer camp organizing guide, YouTube video, podcast episode and SoundCloud audio this week. (2026-12-09)
 - [Orlando Parents Can Explore Day Care Choices in New Ladybird Academy Materials](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/news/2026-12-09-orlando-parents-can-explore-day-care-choices-in/): Ladybird Academy of Dr Phillips published a day care guide this week, with related video and audio formats for Orlando families. (2026-12-09)
 - [Ladybird Academy Shares Summer Camp Planning Material With Orlando Families](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/news/2026-12-09-ladybird-academy-shares-summer-camp-planning/): Ladybird Academy of Dr Phillips published a Summer Camp Orlando guide, a YouTube video, a podcast episode and a SoundCloud audio version. (2026-12-09)
@@ -56,4 +57,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/ladybird-academy-of-dr-phillips-orlando/news/rss.xml)
-- [Main resource site](https://ladybird-academy-dr-phillips-orlando.localwebsites.chatgpt.site)
+- [Main resource site](https://ladybird-academy-dr-phillips.localwebsites.chatgpt.site)
